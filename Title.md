@@ -13,6 +13,6 @@ Documentation
 |Task|How to do the job and complete the goal|
 |Reference| Additional information that is helping you to do the tasks |       
 
-
+![](https://github.com/wikikirilova/wikikirilova/blob/main/magazini-i-serivizi-bike-center-1240.jpg)
 
 [Bike center](https://www.bikecenter.bg/) 
