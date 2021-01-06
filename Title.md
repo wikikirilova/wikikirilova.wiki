@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Title](#Title-of-my-document)
+1. [Title](#Title-document)
 2. [Bike center](#sub-title)        
 
 # Title document    
