@@ -17,11 +17,5 @@ The application has operations such as
 2. Enter a number
 3. Click on the - button
 
---In order to end the operation enter a second number, then choose the = button. That will show  the result of the choosen operation.
-
---The application allows us to use more interesting operations. To multiply the given numbers, choose * button. That will give you the result of the first
-number multiplied by the second.Alternatively use the / button to divide the choosen numbers.
-
---The application works great and it will give you the hand you need to calculate faster!
-
---If you are interested in the calcualtor and want to dive deeper, you can check the more advanced operations! 
+# Summary
+This is a simple calculator app to help you to make different calculations.
