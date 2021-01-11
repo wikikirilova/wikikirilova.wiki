@@ -1,6 +1,6 @@
 # Table of Contents
 1. [Title](#Title-document)
-2. [Bike center](#sub-title)        
+2. [Origin](#sub-title)        
 
 # Title document    
 ## Sub-title            
@@ -13,6 +13,6 @@ Documentation
 |Task|How to do the job and complete the goal|
 |Reference| Additional information that is helping you to do the tasks |       
 
-![Bike center](https://github.com/wikikirilova/wikikirilova/blob/main/magazini-i-serivizi-bike-center-1240.jpg)
+![Origin](https://github.com/wikikirilova/wikikirilova/blob/main/magazini-i-serivizi-bike-center-1240.jpg)
 
 [Bike center](https://www.bikecenter.bg/) 
