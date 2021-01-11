@@ -3,7 +3,7 @@ For parking in different places there are  ticket machines from which you have t
 
 
 
-
+https://github.com/wikikirilova/wikikirilova/blob/main/Ticket%20Machine.png
 
 
 
