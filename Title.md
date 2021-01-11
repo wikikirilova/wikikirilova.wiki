@@ -13,6 +13,6 @@ Documentation
 |Task|How to do the job and complete the goal|
 |Reference| Additional information that is helping you to do the tasks |       
 
-![](https://github.com/wikikirilova/wikikirilova/blob/main/ea_origin_logo_640.0.jpg)
+![Origin](https://github.com/wikikirilova/wikikirilova/blob/main/ea_origin_logo_640.0.jpg)
 
-[Bike center](https://www.bikecenter.bg/) 
+[Origin](https://www.origin.com/irl/en-us/store)
